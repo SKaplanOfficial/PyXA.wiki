@@ -12,3 +12,4 @@ Welcome to the PyXA wiki! Here you will find information on how to use PyXA, ans
 - [Contributing Guidelines](https://github.com/SKaplanOfficial/PyXA/blob/main/CONTRIBUTING.md)
 
 ## Other
+- [Notes on ScriptingBridge in macOS Ventura](https://github.com/SKaplanOfficial/PyXA/wiki/Notes-on-ScriptingBridge-in-macOS-Ventura)
